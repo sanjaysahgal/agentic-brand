@@ -1,0 +1,35 @@
+{
+  "name": "agentic-brand",
+  "version": "0.1.0",
+  "description": "Design tokens and brand system for the agentic app portfolio",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./themes/*": {
+      "import": "./dist/themes/*.js",
+      "types": "./dist/themes/*.d.ts"
+    },
+    "./tailwind": {
+      "import": "./dist/tailwind/preset.js",
+      "types": "./dist/tailwind/preset.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "files": [
+    "dist"
+  ],
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  },
+  "peerDependencies": {
+    "tailwindcss": "^3.4.0 || ^4.0.0"
+  }
+}
